@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo dmesg:*)",
+      "Bash(lspci:*)",
+      "Bash(virsh domstate:*)",
+      "Bash(sudo tee:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
